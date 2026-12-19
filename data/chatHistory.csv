@@ -1,0 +1,13 @@
+﻿role,content
+user,do you remember any numbers ive told you to remember? any previous conversations?
+assistant,"I don't have memory of past conversations or any numbers you've told me to remember. 
+
+Because of how my system is designed to protect your privacy, I start with a clean slate for every new session. Once a chat is closed or reset, I don't retain any personal details, context, or specific information from previous interactions. 
+
+If you shared a number earlier that you need again, feel free to give it to me now!"
+user,and what was the pre-previous conversation about?
+assistant,"I don't have access to that either! Just like with our past conversations, any memory of what we talked about a moment ago is cleared as soon as a new session starts. 
+
+Every time we chat, it's a completely fresh start, so I don't retain any history of our previous exchanges. What would you like to talk about today?"
+user,what was the previous question about?
+assistant,The previous question was about whether I remembered any numbers you told me to remember or anything from previous conversations.
